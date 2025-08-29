@@ -105,4 +105,4 @@ JarvisAssistant/
 
 ## License
 
-Specify your license here. If closed source, retain all rights and usage restrictions.
+MIT
